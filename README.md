@@ -21,11 +21,6 @@ I like building complete systems: from the database and the API to the CI/CD pip
 | [github-actions-leccion1](https://github.com/bruneipotosi-dev/github-actions-leccion1) | CI pipelines with GitHub Actions |
 | [wsa-sushi-project](https://github.com/bruneipotosi-dev/wsa-sushi-project) | Responsive website with SCSS (team project) |
 
-## GitHub stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=bruneipotosi-dev&show_icons=true&hide_border=true" height="150" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bruneipotosi-dev&layout=compact&hide_border=true" height="150" alt="Top languages" />
-
 ## Outside of code
 
 Gym 🏋️ · Mixology 🍸 · Anime 🎌
