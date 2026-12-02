@@ -4,8 +4,6 @@
 
 <div align="center">
 
-# Brunei Paul Potosi Ccuno
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=39D353&center=true&vCenter=true&width=620&lines=Back-end+.NET+Developer;DevOps+%C2%B7+CI%2FCD+%C2%B7+Infrastructure+as+Code;Database+%E2%86%92+API+%E2%86%92+Pipeline" alt="Back-end .NET Developer · DevOps · CI/CD · Infrastructure as Code" />
 
 <p>
