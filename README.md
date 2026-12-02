@@ -1,10 +1,14 @@
-# Hi, I'm Brunei Paul Potosi Ccuno 👋
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/58959408/232639433-cb0aea21-66f0-4508-a771-85e2089c5a87.gif" width="100%" alt="Animated banner" />
+</p>
 
-Web Solutions Architect student at **ITS ICT Piemonte** (Torino), focused on **.NET back-end development** and **DevOps**.
-I like building complete systems: from the database and the API to the CI/CD pipeline that ships them.
+# Brunei Paul Potosi Ccuno
 
-- 🔭 Currently building a maritime booking system in C#/.NET 10, SQL Server, Docker and Azure DevOps
-- 🌱 Learning: ASP.NET Core, Entity Framework Core, T-SQL, Azure DevOps Pipelines
+Back-end developer focused on **C#/.NET** and **DevOps**, based in **Torino**. Web Solutions Architect at **ITS ICT Piemonte**.
+I build complete systems: database, API, web interface and the CI/CD pipeline that ships them.
+
+- 🔧 **Building:** a maritime booking system with C#/.NET 10, SQL Server, Docker and Azure DevOps
+- ⚙️ **Working with:** ASP.NET Core, Entity Framework Core, T-SQL, Azure DevOps Pipelines, Terraform
 - 📍 Torino, Italy
 - 🗣️ Spanish (native) · Italian (B2) · English (B1)
 
