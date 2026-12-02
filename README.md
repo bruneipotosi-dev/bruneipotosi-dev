@@ -1,52 +1,35 @@
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/58959408/232639433-cb0aea21-66f0-4508-a771-85e2089c5a87.gif" width="100%" alt="Solo Leveling Banner" />
+# Hi, I'm Brunei Paul Potosi Ccuno 👋
 
-  <br>
+Web Solutions Architect student at **ITS ICT Piemonte** (Torino), focused on **.NET back-end development** and **DevOps**.
+I like building complete systems: from the database and the API to the CI/CD pipeline that ships them.
 
-  <h1>⚡ BRUNEI PAUL POTOSI CCUNO ⚡</h1>
-  <code>Web Solutions Architect Student | Full-Stack Hunter</code>
+- 🔭 Currently building a maritime booking system in C#/.NET 10, SQL Server, Docker and Azure DevOps
+- 🌱 Learning: ASP.NET Core, Entity Framework Core, T-SQL, Azure DevOps Pipelines
+- 📍 Torino, Italy
+- 🗣️ Spanish (native) · Italian (B2) · English (B1)
 
-  <br><br>
+## Tech stack
 
-  <p align="center">
-    <a href="https://x.com/PaulCcuno">
-      <img src="https://img.shields.io/badge/X-Follow%20Me-000?style=for-the-badge&logo=x&logoColor=white" />
-    </a>
-    <img src="https://img.shields.io/badge/Rank-S_Class_Hunter-00B4D8?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Focus-Architecture-white?style=for-the-badge" />
-  </p>
-</div>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,js,python,html,css,postgres,git,github,docker,terraform,linux,vscode,visualstudio&perline=7" alt="C#, .NET, JavaScript, Python, HTML, CSS, PostgreSQL, Git, GitHub, Docker, Terraform, Linux, VS Code, Visual Studio" />
 
----
+## Featured projects
 
-### 🏛️ Player Dashboard
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>⚔️ Main Skills (Int/Wis)</h4>
-      <img src="https://skillicons.dev/icons?i=cs,js,c,postgres,html,css,git,github,vscode,visualstudio,docker,linux&perline=4" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>🏋️ Training Stats (Str/Vit)</h4>
-      <ul>
-        <li><b>Gym:</b> Progressive Overload Mode</li>
-        <li><b>Mixology:</b> Advanced Crafting</li>
-        <li><b>Anime:</b> High-Tier Consumption</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+| Project | What it shows |
+| --- | --- |
+| [terraform-leccion1](https://github.com/bruneipotosi-dev/terraform-leccion1) | Infrastructure as Code with Terraform |
+| [opentofu-uvicorn](https://github.com/bruneipotosi-dev/opentofu-uvicorn) | Deploying a Python (Uvicorn) service with OpenTofu |
+| [github-actions-leccion1](https://github.com/bruneipotosi-dev/github-actions-leccion1) | CI pipelines with GitHub Actions |
+| [wsa-sushi-project](https://github.com/bruneipotosi-dev/wsa-sushi-project) | Responsive website with SCSS (team project) |
 
----
+## GitHub stats
 
-### 📊 Hunter Statistics
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PaulCcuno&show_icons=true&theme=tokyonight&title_color=00B4D8&icon_color=00B4D8&text_color=ffffff&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PaulCcuno&layout=compact&theme=tokyonight&title_color=00B4D8&text_color=ffffff&hide_border=true" width="48%" />
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=bruneipotosi-dev&show_icons=true&hide_border=true" height="150" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bruneipotosi-dev&layout=compact&hide_border=true" height="150" alt="Top languages" />
 
----
+## Outside of code
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00B4D8&center=true&vCenter=true&width=435&lines=Arise...;Code+Is+My+Weapon;Building+Systems;Breaking+Limits" alt="Typing SVG" />
-</div>
+Gym 🏋️ · Mixology 🍸 · Anime 🎌
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/brunei-paul-potosi-ccuno-76b777163/) · [X](https://x.com/PaulCcuno)
